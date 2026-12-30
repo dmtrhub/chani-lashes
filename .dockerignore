@@ -1,0 +1,9 @@
+.git
+.agents
+.env
+.env.*
+**/bin
+**/obj
+**/node_modules
+**/dist
+**/TestResults

@@ -1,0 +1,6 @@
+@ChaniLashes.Api_HostAddress = http://localhost:5187
+
+GET {{ChaniLashes.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
